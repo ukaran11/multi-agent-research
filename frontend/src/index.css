@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+/* Custom design tokens */
+@theme {
+  --color-brand-50: #eff6ff;
+  --color-brand-500: #3b82f6;
+  --color-brand-600: #2563eb;
+  --color-brand-700: #1d4ed8;
+  --font-sans: "Inter", system-ui, sans-serif;
+}
+
+/* Smooth scrollbar */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: theme(colors.slate.300) transparent;
+}
+
+/* Markdown prose overrides */
+.prose pre {
+  @apply bg-slate-900 text-slate-100 rounded-lg p-4 overflow-x-auto text-sm;
+}
+
+.prose code:not(pre code) {
+  @apply bg-slate-100 text-slate-800 rounded px-1 py-0.5 text-sm font-mono;
+}
+
+.prose h2 {
+  @apply text-xl font-semibold text-slate-800 mt-6 mb-2;
+}
+
+.prose h3 {
+  @apply text-lg font-semibold text-slate-700 mt-4 mb-1;
+}
+
+.prose a {
+  @apply text-brand-600 underline underline-offset-2 hover:text-brand-700;
+}
+
+.prose ul,
+.prose ol {
+  @apply pl-5 space-y-1;
+}
+
+.prose blockquote {
+  @apply border-l-4 border-brand-500 pl-4 italic text-slate-600;
+}
